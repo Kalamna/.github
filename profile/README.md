@@ -1,4 +1,4 @@
-**Kalamna** is an AI-powered Arabic customer support platform for Egyptian SMEs.  
+#### **Kalamna** is an AI-powered Arabic customer support platform for Egyptian SMEs.  
 It delivers smart, emotion-aware chatbots with text and voice support, integrating across WhatsApp, Messenger, and web — powered by **ReactJS**, **FastAPI**, **LangChain**, and **PostgreSQL**.
 
 #### **Graduation Project — Faculty of Computer Science, Benha National University (2025–2026)**
